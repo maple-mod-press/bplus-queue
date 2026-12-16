@@ -1,0 +1,9 @@
+# local ignores - maple-mod-press
+.pytest_cache/
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
+.obsidian/workspace.json
+.DS_Store
